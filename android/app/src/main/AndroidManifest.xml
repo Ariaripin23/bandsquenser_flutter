@@ -1,5 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.bandsequencer.pro">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Permissions for Network Sync and Multitrack Audio -->
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -14,7 +13,7 @@
     <application
         android:label="Band Sequencer Pro"
         android:name="${applicationName}"
-        android:icon="@mipmap/launcher_icon"
+        android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
